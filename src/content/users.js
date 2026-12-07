@@ -1,34 +1,45 @@
+import twitterAmelia from '@/assets/users/twitter/amelia.jpg'
+import twitterGreg from '@/assets/users/twitter/greg.jpg'
+import twitterJk from '@/assets/users/twitter/jk.jpg'
+import igEvyves from '@/assets/users/ig/evyves.jpg'
+import igJuniper from '@/assets/users/ig/juniper.jpg'
+import igGreg from '@/assets/users/ig/greg.jpg'
+import comrade from '@/assets/profile-images/comrade.png'
+import gregPost1 from '@/assets/images/instagram/greg-post1.jpg'
+import gregPost2 from '@/assets/images/instagram/greg-post2.jpg'
+import gregHousemate from '@/assets/images/instagram/greg-housemate.jpg'
+
 export const twitter = {
   amelia: {
     name: 'Amelia Collins',
     verified: true,
     handle: '@aecollins_92',
     bio: 'Real women only.',
-    avatar: '/src/assets/users/twitter/amelia.jpg'
+    avatar: twitterAmelia
   },
   greg: {
     name: 'The Logic Trap',
     verified: true,
     handle: '@thelogictrapper',
     bio: '',
-    avatar: '/src/assets/users/twitter/greg.jpg'
+    avatar: twitterGreg
   },
   jk: {
     name: 'J.K. Rowling',
     verified: true,
     handle: '@jk_rowling',
     bio: 'Writer sometimes known as Robert Galbraith',
-    avatar: '/src/assets/users/twitter/jk.jpg'
+    avatar: twitterJk
   }
 }
 export const chat = {
   evyves: {
     name: 'EvYves',
-    avatar: 'src/assets/users/ig/evyves.jpg',
+    avatar: igEvyves,
   },
   comrade: {
     name: 'Julian',
-    avatar: 'src/assets/profile-images/comrade.png',
+    avatar: comrade,
   }
 }
 
@@ -43,7 +54,7 @@ export const instagram = {
     following: 410,
     pronouns: 'He/They',
     link: 'http://tiktok.com/@juniper.in.bloom148',
-    avatar: '/src/assets/users/ig/juniper.jpg',
+    avatar: igJuniper,
     images: []
   },
   greg: {
@@ -56,11 +67,11 @@ export const instagram = {
     following: 2319,
     pronouns: 'He/Him',
     link: 'youtube.com/@TheLogicTrap',
-    avatar: '/src/assets/users/ig/greg.jpg',
+    avatar: igGreg,
     images: [
-      'src/assets/images/instagram/greg-post1.jpg',
-      'src/assets/images/instagram/greg-post2.jpg',
-      'src/assets/images/instagram/greg-housemate.jpg',
+      gregPost1,
+      gregPost2,
+      gregHousemate,
     ]
   },
   evyves: {
@@ -73,7 +84,7 @@ export const instagram = {
     following: 587,
     pronouns: 'They/Them',
     link: null,
-    avatar: 'src/assets/users/ig/evyves.jpg',
+    avatar: igEvyves,
     images: null
   }
 }

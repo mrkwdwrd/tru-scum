@@ -1,10 +1,22 @@
+import logicTrapLogo from '@/assets/images/LogicTrap_logo.png'
+import jingleVideo from '@/assets/videos/jingle.mp4'
+import debateVideo from '@/assets/videos/debate.mp4'
+import gaAvatar from '@/assets/images/ga-yt.jpg'
+import pinkFloydVideo from '@/assets/videos/pinkfloyd.mp4'
+import drppAvatar from '@/assets/images/drpp.jpg'
+import pimpleVideo from '@/assets/videos/pimple.mp4'
+import universalAvatar from '@/assets/images/channels4_profile.jpg'
+import catsMovieVideo from '@/assets/videos/cats-movie.mp4'
+import catsAvatar from '@/assets/images/catsyt.jpg'
+import catsMusicalVideo from '@/assets/videos/catsmusical.mp4'
+
 export const videos = {
   debateIntro: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/jingle.mp4',
+    source: jingleVideo,
     start: 0,
     playAt: 0,
     stopAt: 10,
@@ -13,9 +25,9 @@ export const videos = {
   debate1: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 0,
     playAt: 6,
     stopAt: 28,
@@ -24,9 +36,9 @@ export const videos = {
   debate2: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 28,
     playAt: 30,
     stopAt: 58,
@@ -35,9 +47,9 @@ export const videos = {
   debateStill: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 58,
     playAt: 58,
     stopAt: 58,
@@ -46,9 +58,9 @@ export const videos = {
   debate3: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 50,
     playAt: 59,
     stopAt: 74,
@@ -57,9 +69,9 @@ export const videos = {
   debate4: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 70,
     playAt: 76,
     stopAt: 97.5,
@@ -68,9 +80,9 @@ export const videos = {
   debate5: {
     title: 'Debate: Real Women Only vs The Logic Trap',
     user: 'The Logic Trap',
-    avatar: '/src/assets/images/LogicTrap_logo.png',
+    avatar: logicTrapLogo,
     likes: '5.7k',
-    source: '/src/assets/videos/debate.mp4',
+    source: debateVideo,
     start: 95,
     playAt: 98,
     stopAt: 108,
@@ -79,9 +91,9 @@ export const videos = {
   pinkFloyd: {
     title: 'Pink Floyd Another Brick In The Wall (HQ)',
     user: 'Guilherme Alves',
-    avatar: '/src/assets/images/ga-yt.jpg',
+    avatar: gaAvatar,
     likes: '217k',
-    source: '/src/assets/videos/pinkfloyd.mp4',
+    source: pinkFloydVideo,
     start: 180,
     playAt: 245,
     stopAt: 260,
@@ -90,9 +102,9 @@ export const videos = {
   pimplePopping: {
     title: 'Dr. Pimple Popper\'s Top Pops: Blackheads!!',
     user: 'Dr Pimple Popper',
-    avatar: '/src/assets/images/drpp.jpg',
+    avatar: drppAvatar,
     likes: '23k',
-    source: '/src/assets/videos/pimple.mp4',
+    source: pimpleVideo,
     start: 0,
     playAt: 0,
     stopAt: 150,
@@ -101,9 +113,9 @@ export const videos = {
   catsMovie: {
     title: 'Cats | Skimbleshanks the Railway Cat in 4K HDR',
     user: 'Universal Pitures',
-    avatar: '/src/assets/images/channels4_profile.jpg',
+    avatar: universalAvatar,
     likes: '10k',
-    source: '/src/assets/videos/cats-movie.mp4',
+    source: catsMovieVideo,
     start: 0,
     playAt: 5,
     stopAt: 18,
@@ -112,9 +124,9 @@ export const videos = {
   cats: {
     title: 'The Cats at the Jellicle Ball',
     user: 'Cats The Musical',
-    avatar: '/src/assets/images/catsyt.jpg',
+    avatar: catsAvatar,
     likes: '5.8k',
-    source: '/src/assets/videos/catsmusical.mp4',
+    source: catsMusicalVideo,
     start: 0,
     playAt: 45,
     stopAt: 260,

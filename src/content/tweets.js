@@ -1,3 +1,13 @@
+import GjGCOzdWcAAIRA5 from '@/assets/tweet-images/GjGCOzdWcAAIRA5.jpeg'
+import GYQx9VVWEAANois from '@/assets/tweet-images/GYQx9VVWEAANois.jpeg'
+import dailymail from '@/assets/tweet-images/dailymail.png'
+import F8pYgyLbYAAw9Xs from '@/assets/tweet-images/F8pYgyLbYAAw9Xs.jpeg'
+import thomaswillet from '@/assets/tweet-images/thomaswillet.png'
+import Gf6JqBcWwAABuk_ from '@/assets/tweet-images/Gf6JqBcWwAABuk-.jpeg'
+import Gc8lyRBXcAAA3rD from '@/assets/tweet-images/Gc8lyRBXcAAA3rD.jpeg'
+import Gamz2mAXgAA40Km from '@/assets/tweet-images/Gamz2mAXgAA40Km.jpeg'
+import benjaminryan from '@/assets/tweet-images/benjaminryan.png'
+
 export const tweet = {
   amelia: {
     user: 'amelia',
@@ -78,7 +88,7 @@ export const tweetStorm = {
       time: '8:27 PM',
       date: 'Feb 6, 2025',
       content: "Congratulations to every single person on the left who’s been campaigning to destroy women’s and girls’ rights. Without you, there’d be no images like this.",
-      image: 'src/assets/tweet-images/GjGCOzdWcAAIRA5.jpeg',
+      image: GjGCOzdWcAAIRA5,
       views: '40.3M',
       comments: '18k',
       retweets: '93k',
@@ -90,7 +100,7 @@ export const tweetStorm = {
       time: '4:40 AM',
       date: 'Sep 25, 2024',
       content: "I get the same royalties whether you read them or burn them. Enjoy your marshmallows! 😘",
-      image: 'src/assets/tweet-images/GYQx9VVWEAANois.jpeg',
+      image: GYQx9VVWEAANois,
       views: '24M',
       comments: '23k',
       retweets: '38k',
@@ -102,7 +112,7 @@ export const tweetStorm = {
       time: '4:40 AM',
       date: 'May 12, 2024',
       content: "I didn’t compare him to one. He IS one.",
-      image: 'src/assets/tweet-images/dailymail.png',
+      image: dailymail,
       views: '29M',
       comments: '12k',
       retweets: '47k',
@@ -114,7 +124,7 @@ export const tweetStorm = {
       time: '12:59 AM',
       date: 'Oct 18, 2023',
       content: "No.",
-      image: 'src/assets/tweet-images/F8pYgyLbYAAw9Xs.jpeg',
+      image: F8pYgyLbYAAw9Xs,
       views: '47M',
       comments: '28K',
       retweets: '66K',
@@ -126,7 +136,7 @@ export const tweetStorm = {
       time: '6:26 AM',
       date: 'Feb 28, 2025',
       content: "Explain what makes them trans.",
-      image: 'src/assets/tweet-images/thomaswillet.png',
+      image: thomaswillet,
       views: '37.9M',
       comments: '5.7K',
       retweets: '25K',
@@ -149,7 +159,7 @@ export const tweetStorm = {
       time: '6:21 AM',
       date: 'Dec 29, 2024',
       content: "There are no trans kids. No child is 'born in the wrong body'. There are only adults like you, prepared to sacrifice the health of minors to bolster your belief in an ideology that will end up wreaking more harm than lobotomies and false memory syndrome combined.",
-      image: 'src/assets/tweet-images/Gf6JqBcWwAABuk-.jpeg',
+      image: Gf6JqBcWwAABuk_,
       views: '11.8M',
       comments: '8.3K',
       retweets: '30K',
@@ -183,7 +193,7 @@ export const tweetStorm = {
       time: '10:52 AM',
       date: 'Nov 22, 2024',
       content: "If a man is a woman, there's no such thing as a woman. You're desperate to be categorised as female, but by entering the category, you destroy it. You know that, which must suck for you, but not as much as it sucks for the women & girls fighting to retain their rights and spaces.",
-      image: 'src/assets/tweet-images/Gc8lyRBXcAAA3rD.jpeg',
+      image: Gc8lyRBXcAAA3rD,
       views: '7.9M',
       comments: '6.5K',
       retweets: '23K',
@@ -206,7 +216,7 @@ export const tweetStorm = {
       time: '8:54 AM',
       date: 'Oct 24, 2024',
       content: "'We must not publish a study that says we're harming children because people who say we're harming children will use the study as evidence that we're harming children, which might make it difficult for us to continue harming children.'",
-      image: 'src/assets/tweet-images/Gamz2mAXgAA40Km.jpeg',
+      image: Gamz2mAXgAA40Km,
       views: '27.9M',
       comments: '3.6K',
       retweets: '51K',
@@ -229,7 +239,7 @@ export const tweetStorm = {
       time: '2:32 AM',
       date: 'Jun 30, 2025',
       content: "When you tell a woman she must pretend a man is a woman, you’re asserting the right to control her speech and perception of reality, while also trivialising and devaluing her female-specific experience. You’re asking her to agree that ‘woman’ is a concept men can embody at will.",
-      image: 'src/assets/tweet-images/benjaminryan.png',
+      image: benjaminryan,
       views: '11.1M',
       comments: '4.5K',
       retweets: '24K',
